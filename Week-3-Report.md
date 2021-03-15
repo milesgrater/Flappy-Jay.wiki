@@ -21,7 +21,7 @@
 ## Individual Contributions
 
 * ### Goals From Previous Week
-    * SSam: Uploading weekly meeting to Github Wiki section of repo, continuing graphic design (only needs to be done once leaderboard is ready to be implemented)
+    * Sam: Uploading weekly meeting to Github Wiki section of repo, continuing graphic design (only needs to be done once leaderboard is ready to be implemented)
     * Adam: Writing weekly meeting agenda, determining how to link game environment with MySQL database for user leaderboard info
     * Miles: Coding in Pipes and potentially starting to tinker around with flying physics in Flappy Jay
 
