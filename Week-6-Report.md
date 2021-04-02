@@ -3,7 +3,7 @@
 ## Team Report
 
 * ### Goals From Previous Week
-    * Sam: Uploading weekly meeting to Github Wiki section of repo, finding accessiblilty for using Mac to transfer to mobile
+    * Sam: Uploading weekly meeting to Github Wiki section of repo, finding accessibility for using Mac to transfer to mobile
     * Adam: Writing weekly meeting agenda, beginning to design leaderboard prototype
     * Miles: Importing database code to main file, working on flight mechanics
 
@@ -21,7 +21,7 @@
 ## Individual Contributions
 
 * ### Goals From Previous Week
-    * Sam: Uploading weekly meeting to Github Wiki section of repo, finding accessiblilty for using Mac to transfer to mobile
+    * Sam: Uploading weekly meeting to Github Wiki section of repo, finding accessibility for using Mac to transfer to mobile
     * Adam: Writing weekly meeting agenda, beginning to design leaderboard prototype
     * Miles: Importing database code to main file, working on flight mechanics
 
@@ -33,4 +33,4 @@
 * ### Goals For Next Week
     * Sam: Uploading weekly meeting to Github Wiki section of repo, update graphics as needed/requested
     * Adam: Writing weekly meeting agenda, fix access issues for school network
-    * Miles: Continute coding game mechanics, mainly collision detection
+    * Miles: Continue coding game mechanics, mainly collision detection
